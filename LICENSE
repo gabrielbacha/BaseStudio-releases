@@ -1,29 +1,163 @@
-BaseStudio License
+BaseStudio End User License Agreement
 
-Copyright (c) 2026 Gabriel Bacha. All rights reserved.
+Copyright (c) 2026 Imperfect Labs LLC. All rights reserved.
 
-This license covers the BaseStudio desktop application and the BaseStudio
-plugin for Obsidian.
+This agreement is between you and Imperfect Labs LLC, a Wyoming limited
+liability company ("we", "us"). It covers the BaseStudio desktop application
+and the BaseStudio plugin for Obsidian, with their updates and documentation
+("BaseStudio"). When you install or use BaseStudio, you accept this agreement.
+If you do not accept it, do not install or use BaseStudio. If you accept it for
+a company or another organization, you confirm that you can bind it to this
+agreement.
 
-Subject to these terms, Gabriel Bacha grants you a non-exclusive, worldwide,
-royalty-free license to download, install and use the unmodified BaseStudio
-desktop application, and the unmodified BaseStudio plugin in Obsidian, for
-personal or internal business use.
+1. Free use
 
-Except as permitted by applicable law or with prior written permission from
-Gabriel Bacha, you may not redistribute, sublicense, sell, modify or create
-derivative works of the proprietary BaseStudio portions of this distribution.
-No license to the private source code is granted by this distribution.
+We give you a non-exclusive, non-transferable, worldwide license to install and
+use the unmodified BaseStudio, free of charge, for personal or business use,
+within the limits of the free version. The limits are described at
+https://basestudio.dev/docs/reference/pro/.
 
-Third-party components remain governed by their respective licenses. For the
-plugin, those licenses are reproduced in THIRD-PARTY-NOTICES.txt and retained
-in the distributed bundle. Nothing in this license restricts rights granted
-under those third-party licenses or under any separately provided license for
-an earlier copy of BaseStudio. The @gabrielbacha/bases-contract package keeps
-its own MIT license and is not covered by this license.
+2. BaseStudio Pro
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+A BaseStudio Pro license removes the limits of the free version. You buy it
+once; there is no subscription. With a Pro license key, you can:
+
+  a. use BaseStudio Pro on as many devices at the same time as the activation
+     limit of your purchase permits. You can release a device's activation and
+     use the key on another device;
+  b. use every future update of BaseStudio at no extra cost, for life, and keep
+     using any version you received for as long as you want.
+
+A Pro license is for one person. You can use it for your own work and for your
+employer's or clients' work. Do not share your key with other people. A company
+that wants BaseStudio Pro for more people must buy one license for each person.
+
+3. License checks
+
+BaseStudio checks a Pro license key with the license key API of Polar when
+you enter it and from time to time after that, as the privacy policy describes
+(https://basestudio.dev/docs/reference/privacy/). If a key was refunded,
+disabled or used against this agreement, BaseStudio returns to the free version
+on the devices that use it. Your notes and databases stay on your device and
+are not changed.
+
+4. Updates
+
+The desktop application checks for new versions and can download and install
+them. You can turn off automatic checks in its settings. Obsidian installs the
+plugin's updates. An update can add, change or remove features. We have no
+obligation to make updates, or to keep a feature or a service that BaseStudio
+uses available.
+
+5. What you must not do
+
+Except where the law gives you the right, you must not:
+
+  a. copy, sell, rent, sublicense or redistribute BaseStudio, except that you
+     can share the free, unmodified installers and plugin files;
+  b. modify, reverse engineer, decompile or disassemble BaseStudio, or make
+     derivative works of it;
+  c. remove, change or get around the license checks or the limits of the
+     free version;
+  d. share, sell or publish a Pro license key;
+  e. use BaseStudio in a way that breaks the law.
+
+This agreement gives you no license to the source code of BaseStudio.
+
+6. Your data, your files and AI agents
+
+You keep all rights in your notes, your Bases and your databases. We get no
+rights in them. BaseStudio changes the files that you, or the tools you connect
+to it, tell it to change. If you connect an AI agent or another program to
+BaseStudio (for example through its command line or its MCP server), you are
+responsible for what that program does with your files. Keep backups.
+
+7. Other products and services
+
+BaseStudio works with Obsidian and uses services of other companies, such as
+Polar, GitHub and Sentry. Their own terms apply to them, and we are not
+responsible for them. Obsidian is a trademark of Dynalist Inc. We are not
+affiliated with Obsidian or Dynalist Inc., and they do not endorse BaseStudio.
+
+8. Ownership
+
+BaseStudio is licensed, not sold. We keep all rights in BaseStudio that this
+agreement does not give to you. If you send us ideas or feedback, we can use
+them without any obligation to you.
+
+9. Third-party components
+
+Third-party components in BaseStudio stay under their own licenses. Their
+notices are in THIRD-PARTY-NOTICES.txt, which comes with the plugin and the
+desktop app. This agreement does not limit the rights that those licenses give
+you. The @gabrielbacha/bases-contract package has its own MIT license, and this
+agreement does not apply to it.
+
+10. Purchases and refunds
+
+Polar sells BaseStudio Pro to you as the merchant of record. The terms
+of sale and the refund policy are at
+https://basestudio.dev/docs/reference/terms/.
+
+11. End of the license
+
+This agreement continues until it ends. It ends automatically if you do not
+obey it. When it ends, stop using BaseStudio and delete your copies. Sections
+5 to 9 and 12 to 17 continue after it ends.
+
+12. No warranty
+
+BASESTUDIO IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NONINFRINGEMENT. TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER
-IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
-SOFTWARE OR ITS USE.
+NONINFRINGEMENT. WE DO NOT WARRANT THAT BASESTUDIO IS FREE OF ERRORS OR THAT
+IT WILL NOT LOSE DATA. KEEP BACKUPS OF YOUR NOTES AND DATABASES.
+
+13. Limitation of liability
+
+TO THE EXTENT THE LAW PERMITS, WE ARE NOT LIABLE FOR INDIRECT, INCIDENTAL,
+SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST DATA, PROFITS OR
+GOODWILL. OUR TOTAL LIABILITY FOR ALL CLAIMS ABOUT BASESTUDIO IS LIMITED TO THE
+AMOUNT THAT YOU PAID FOR BASESTUDIO PRO, OR US$10 IF YOU PAID NOTHING.
+
+14. Your rights as a consumer
+
+If you are a consumer, the law of your country can give you rights that this
+agreement cannot remove or limit. Nothing in this agreement affects those
+rights. Where the law does not let us exclude a warranty or limit our
+liability, we exclude or limit it only as far as the law permits.
+
+15. Export and sanctions
+
+You must not use, export or re-export BaseStudio against the export control or
+sanctions laws of the United States or of another country that applies to you.
+You confirm that you are not in a country under a United States embargo and
+that you are not on a United States list of restricted persons.
+
+16. Law and disputes
+
+The laws of the State of Wyoming, USA, govern this agreement, without regard to
+its rules on conflicts of law. The state and federal courts in Wyoming decide
+disputes about it. This does not remove the protection that the mandatory
+consumer law of your country of residence gives you, or your right as a
+consumer to go to the courts of your country.
+
+17. General
+
+This agreement, the terms of sale and the privacy policy are the complete
+agreement between you and us about BaseStudio. If a court finds that a part of
+this agreement cannot be enforced, the rest stays in force. If we do not
+enforce a right, we do not give it up. You cannot transfer this agreement. We
+can transfer it to a company that takes over BaseStudio. For United States
+government users, BaseStudio is commercial computer software, and the
+government gets only the rights that this agreement gives.
+
+18. Changes
+
+We can publish a new version of this agreement for later versions of
+BaseStudio. The version that came with a copy of BaseStudio applies to that
+copy.
+
+19. Contact
+
+Imperfect Labs LLC
+support@basestudio.dev
